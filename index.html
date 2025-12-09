@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oferta Especial - Chef IA Sem Glúten</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuração de Cores e Estilos -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#FFF8F0',       // Creme fundo
+                            primary: '#D97706',  // Laranja queimado
+                            secondary: '#78350F', // Marrom café
+                            accent: '#84CC16',    // Verde
+                            danger: '#DC2626'     // Vermelho Urgência
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Fredoka', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.1)',
+                        'button': '0 4px 0px 0px #15803d', // Sombra verde escuro para botão SIM
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        @keyframes pulse-gentle {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        .btn-pulse {
+            animation: pulse-gentle 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-brand-bg text-gray-800 font-sans antialiased">
+
+    <!-- BARRA DE ALERTA NO TOPO -->
+    <div class="bg-brand-danger text-white text-center py-3 px-4 font-bold text-sm uppercase tracking-wider sticky top-0 z-50 shadow-md">
+        <i data-lucide="alert-triangle" class="w-4 h-4 inline-block mr-1 mb-1"></i>
+        Atenção! Oferta exclusiva — só agora
+    </div>
+
+    <!-- BARRA DE PROGRESSO -->
+    <div class="w-full bg-gray-200 h-2">
+        <div class="bg-brand-accent h-2 w-[80%]"></div>
+    </div>
+    <div class="text-xs text-center text-gray-500 mt-1 font-semibold">PEDIDO 80% CONCLUÍDO</div>
+
+    <main class="max-w-md mx-auto px-6 py-8">
+
+        <!-- CONFIRMAÇÃO DO PEDIDO ANTERIOR -->
+        <div class="bg-green-100 border border-green-200 rounded-xl p-4 flex items-start gap-3 mb-8 shadow-sm">
+            <div class="bg-green-500 text-white rounded-full p-1 mt-1">
+                <i data-lucide="check" class="w-4 h-4"></i>
+            </div>
+            <div>
+                <h3 class="font-bold text-green-800 text-sm">Sucesso!</h3>
+                <p class="text-green-700 text-sm leading-tight">Você já garantiu acesso ao Código dos Bolos Sem Glúten.</p>
+            </div>
+        </div>
+
+        <!-- HEADLINE DE TRANSIÇÃO -->
+        <div class="text-center mb-8">
+            <h2 class="font-bold text-brand-danger text-lg mb-2">MAS ANTES DE FINALIZAR...</h2>
+            <p class="text-2xl font-display font-bold text-brand-secondary leading-tight">
+                Quero te fazer uma proposta que vai deixar sua cozinha ainda mais prática.
+            </p>
+        </div>
+
+        <!-- APRESENTAÇÃO DO PRODUTO (CARD) -->
+        <div class="bg-white rounded-2xl shadow-soft border border-orange-100 overflow-hidden mb-8">
+            <div class="bg-brand-secondary p-4 text-center">
+                <span class="bg-white/20 text-white text-xs font-bold px-2 py-1 rounded-full uppercase mb-2 inline-block">Novo</span>
+                <h1 class="font-display text-2xl text-white font-bold">Chef IA Sem Glúten 🤖</h1>
+                <p class="text-orange-100 text-sm">Seu assistente pessoal de receitas</p>
+            </div>
+
+            <div class="p-6">
+                <!-- SIMULAÇÃO DE CHAT -->
+                <div class="bg-gray-50 rounded-xl border border-gray-200 p-4 mb-6 space-y-3 relative">
+                    <p class="text-[10px] text-center text-gray-400 font-bold uppercase tracking-widest mb-2">Simulação</p>
+                    
+                    <!-- Balão Usuário -->
+                    <div class="flex justify-end">
+                        <div class="bg-brand-primary text-white text-sm py-2 px-3 rounded-l-xl rounded-tr-xl max-w-[85%] shadow-sm">
+                            Tenho ovos, banana e cacau. O que eu faço?
+                        </div>
+                    </div>
+
+                    <!-- Balão IA -->
+                    <div class="flex justify-start">
+                        <div class="bg-white text-gray-700 text-sm py-2 px-3 rounded-r-xl rounded-tl-xl max-w-[90%] border border-gray-100 shadow-sm">
+                            <p class="font-bold text-brand-primary mb-1 text-xs">Chef IA:</p>
+                            Perfeito! Vamos fazer um <strong>Bolo de Caneca Low Carb</strong> em 3 minutos.
+                            <br><br>
+                            Misture 1 banana amassada, 1 ovo e 1 colher de cacau...
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-center text-gray-600 mb-6 font-medium">
+                    Cria receitas personalizadas em segundos, usando apenas o que você tem em casa.
+                </p>
+
+                <ul class="space-y-3 text-sm text-gray-700 mb-6">
+                    <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i> Receitas 100% sem glúten e leite</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i> Opções sem açúcar garantidas</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i> Passo a passo simples</li>
+                    <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-brand-accent"></i> Dicas de fofura e textura</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PARA QUEM É -->
+        <section class="mb-8">
+            <h3 class="font-bold text-brand-secondary text-center mb-4">Perfeito para quem:</h3>
+            <div class="grid grid-cols-2 gap-3">
+                <div class="bg-white p-3 rounded-lg shadow-sm text-center border border-gray-100">
+                    <i data-lucide="repeat" class="w-6 h-6 text-brand-primary mx-auto mb-2"></i>
+                    <p class="text-xs font-medium">Quer variar além das 12 receitas</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg shadow-sm text-center border border-gray-100">
+                    <i data-lucide="piggy-bank" class="w-6 h-6 text-brand-primary mx-auto mb-2"></i>
+                    <p class="text-xs font-medium">Quer economizar ingredientes</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg shadow-sm text-center border border-gray-100">
+                    <i data-lucide="clock" class="w-6 h-6 text-brand-primary mx-auto mb-2"></i>
+                    <p class="text-xs font-medium">Quer praticidade no dia a dia</p>
+                </div>
+                <div class="bg-white p-3 rounded-lg shadow-sm text-center border border-gray-100">
+                    <i data-lucide="help-circle" class="w-6 h-6 text-brand-primary mx-auto mb-2"></i>
+                    <p class="text-xs font-medium">Não sabe adaptar receitas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- POR QUE FUNCIONA -->
+        <div class="bg-orange-50 border-l-4 border-brand-primary p-4 mb-8 rounded-r-lg">
+            <h4 class="font-bold text-brand-secondary text-sm mb-1">Por que funciona tão bem?</h4>
+            <p class="text-xs text-gray-700 leading-relaxed">
+                Ele foi treinado exatamente com as mesmas regras e padrões das receitas da Sofia: <span class="font-bold">simples, leves, baratas, funcionais e fáceis de executar.</span>
+            </p>
+        </div>
+
+        <!-- PREÇO E CTA -->
+        <div class="text-center bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+            <p class="text-gray-400 text-sm mb-1">De <span class="line-through decoration-red-500">R$49,90</span> por apenas:</p>
+            <div class="text-4xl font-display font-bold text-brand-primary mb-2">R$ 19,90</div>
+            <p class="text-xs text-brand-danger font-bold mb-6 animate-pulse">⚠️ Oferta única. Não aparece novamente.</p>
+
+            <!-- BOTÃO SIM -->
+            <a href="https://pay.cakto.com.br/msinhws_682378" class="btn-pulse block w-full bg-green-600 hover:bg-green-700 text-white font-bold text-lg py-4 rounded-xl shadow-button transition-transform active:translate-y-1 active:shadow-none mb-4 leading-tight">
+                SIM, QUERO ADICIONAR <br>
+                <span class="text-sm font-normal">O Chef IA Sem Glúten ao meu pedido</span>
+            </a>
+
+            <!-- BOTÃO NÃO (FECHAR JANELA) -->
+            <!-- Nota: O comando window.close() tenta fechar a aba. Se o navegador bloquear, nada acontecerá. 
+                 Nesse caso, a prática padrão é substituir este link pelo link da página de "Obrigado/Acesso". -->
+            <a href="javascript:void(0)" onclick="window.close()" class="inline-block text-gray-400 text-xs hover:text-gray-600 border-b border-gray-300 pb-0.5 transition-colors cursor-pointer">
+                Não, não quero receitas personalizadas agora.
+            </a>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-6 text-gray-400 text-[10px]">
+        &copy; 2024 Sofia Martins. Todos os direitos reservados.
+    </footer>
+
+    <!-- Script para ícones -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
