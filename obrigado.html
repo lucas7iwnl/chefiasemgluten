@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Confirmado - Sofia Martins</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuração de Cores e Estilos -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#FFF8F0',       // Creme fundo
+                            primary: '#D97706',  // Laranja queimado
+                            secondary: '#78350F', // Marrom café
+                            accent: '#84CC16',    // Verde Sucesso
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Fredoka', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.1)',
+                        'button': '0 4px 0px 0px #92400E',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Animação de confete caindo (simples) */
+        @keyframes confetti-fall {
+            0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+        }
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background-color: #fca5a5;
+            animation: confetti-fall 4s linear infinite;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="bg-brand-bg text-gray-800 font-sans antialiased overflow-x-hidden min-h-screen flex flex-col">
+
+    <!-- Efeito de Confete (Visual CSS) -->
+    <div class="confetti" style="left: 10%; animation-delay: 0s; background: #D97706;"></div>
+    <div class="confetti" style="left: 30%; animation-delay: 2s; background: #84CC16;"></div>
+    <div class="confetti" style="left: 70%; animation-delay: 1s; background: #78350F;"></div>
+    <div class="confetti" style="left: 90%; animation-delay: 3s; background: #F59E0B;"></div>
+
+    <main class="flex-grow flex items-center justify-center p-6 relative z-10">
+        <div class="max-w-md w-full bg-white rounded-3xl shadow-soft border-2 border-brand-bg overflow-hidden">
+            
+            <!-- Cabeçalho Verde de Sucesso -->
+            <div class="bg-brand-accent p-8 text-center relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+                
+                <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg animate-bounce">
+                    <i data-lucide="check" class="w-10 h-10 text-brand-accent stroke-[3]"></i>
+                </div>
+                
+                <h1 class="font-display text-3xl text-white font-bold mb-2">Pedido Confirmado!</h1>
+                <p class="text-green-100 text-sm font-medium">Sua compra foi realizada com sucesso.</p>
+            </div>
+
+            <!-- Conteúdo Principal -->
+            <div class="p-8">
+                
+                <p class="text-center text-gray-600 mb-8 leading-relaxed">
+                    Parabéns! Você acaba de garantir seu acesso ao <br>
+                    <strong class="text-brand-secondary">Código dos Bolos Sem Glúten</strong>.
+                </p>
+
+                <!-- Passo a Passo de Acesso -->
+                <div class="space-y-6 mb-8">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-brand-primary font-bold">1</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-sm">Verifique seu E-mail</h3>
+                            <p class="text-xs text-gray-500 mt-1">Acabamos de enviar seus dados de acesso para o e-mail cadastrado.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-brand-primary font-bold">2</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-sm">Olhe na Caixa de Spam</h3>
+                            <p class="text-xs text-gray-500 mt-1">Às vezes o e-mail pode cair na aba de "Promoções" ou "Spam".</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-brand-primary font-bold">3</div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-sm">Acesse e Aproveite</h3>
+                            <p class="text-xs text-gray-500 mt-1">Clique no link do e-mail, baixe seu material e comece a cozinhar!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botão de E-mail REMOVIDO -->
+
+                <!-- Suporte WhatsApp REMOVIDO -->
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-6 text-gray-400 text-[10px] relative z-10">
+        &copy; 2024 Sofia Martins. Todos os direitos reservados.
+    </footer>
+
+    <!-- Script para ícones -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
